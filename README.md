@@ -1,15 +1,14 @@
 ## Hi there 👋
 
-<!--
-**yousefmafarouk/yousefmafarouk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Hi, I'm Yousef 👋
 
-# Hi, I'm yousef👋
-
-I'm learning/building with [almadrasa school programing].
+I'm learning and building with Almadrasa School programming.
 
 ## Featured projects
-- [Project name](link) — What it does
-- [Project name](link) — What it does
+
+- [Project name](project-link) — What it does
+- [Project name](project-link) — What it does
 
 ## Find me
-- [ in LinkedIn](Yousef Mohamed A Farouk)
+
+- [LinkedIn — Yousef Mohamed A Farouk](https://linkedin.com/in/your-profile)
